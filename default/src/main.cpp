@@ -1,15 +1,9 @@
 {%- if comments -%}
 /**
- * Include the Geode headers.
+ * Include the project's headers.
  */
 {% endif -%}
-#include <Geode/Geode.hpp>
-{% if comments %}
-/**
- * Brings cocos2d and all Geode namespaces to the current scope.
- */
-{%- endif %}
-using namespace geode::prelude;
+#include "includes.hpp"
 {% if comments %}
 /**
  * `$modify` lets you extend and modify GD's classes.
