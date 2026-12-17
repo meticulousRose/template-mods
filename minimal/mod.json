@@ -10,8 +10,5 @@
 	"name": "{{ name }}",
 	"version": "{{ version }}",
 	"developer": "{{ developer }}",
-	"description": "{{ description }}",
-	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
-	}
+	"description": "{{ description }}"
 }
